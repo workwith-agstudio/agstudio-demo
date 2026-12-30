@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5ef">
+<meta name="description" content="Request an interior design consultation with AG Studio.">
+<title>Contact | AG Studio</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js" defer>
+</script>
+<script src="script.js" defer>
+</script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="header">
+<div class="wrap nav">
+<a class="brand" href="index.html" aria-label="AG Studio home">
+<img src="assets/logo.svg" alt="" width="46" height="46">
+<span class="brand-name">AG Studio<small>INTERIORS & DESIGN</small>
+</span>
+</a>
+<button class="menu" aria-expanded="false" aria-controls="nav-links">Menu ☰</button>
+<nav class="links" id="nav-links" aria-label="Main navigation">
+<a href="index.html">Home</a>
+<a href="projects.html">Projects</a>
+<a href="services.html">Services &amp; About</a>
+<a href="contact.html" aria-current="page">Contact</a>
+</nav>
+<a class="btn" href="contact.html">Book a consultation <span aria-hidden="true">↗</span>
+</a>
+</div>
+</header>
+<main id="main">
+<section class="contact">
+<div class="wrap">
+<div class="pagehead">
+<h1>Book an enquiry.</h1>
+<p>Tell us a little about your space and what you have in mind.</p>
+</div>
+<form class="form" id="enquiry-form">
+<div class="formgrid">
+<div class="field">
+<label for="name">Full name</label>
+<input id="name" name="name" autocomplete="name" required placeholder="Your name" maxlength="100">
+</div>
+<div class="field">
+<label for="phone">Phone / WhatsApp</label>
+<input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="Your contact number" maxlength="20">
+</div>
+<div class="field">
+<label for="type">Project type</label>
+<select id="type" name="type" required>
+<option value="">Select project type</option>
+<option>Residential</option>
+<option>Commercial</option>
+<option>Renovation</option>
+</select>
+</div>
+<div class="field">
+<label for="budget">Approximate budget</label>
+<select id="budget" name="budget" required>
+<option value="">Select budget range</option>
+<option>Under ₹5 lakh</option>
+<option>₹5–10 lakh</option>
+<option>₹10–20 lakh</option>
+<option>₹20–40 lakh</option>
+<option>Above ₹40 lakh</option>
+<option>Not decided yet</option>
+</select>
+</div>
+<div class="field full">
+<label for="location">Property location / city</label>
+<input id="location" name="location" required placeholder="e.g. Bangalore, Karnataka" maxlength="160">
+</div>
+<div class="field full">
+<label for="details">Tell us about your project (optional)</label>
+<textarea id="details" name="details" maxlength="1000" placeholder="Property size, design preferences or anything you would like us to know...">
+</textarea>
+</div>
+</div>
+<p class="formnote" id="form-note">Demo enquiry: use sample details only. Nothing is sent or saved.</p>
+<button class="btn" type="submit">Submit enquiry ↗</button>
+<p class="formstatus" id="form-status" role="status">
+</p>
+</form>
+</div>
+</section>
+<section class="studio-map" id="studio-map" aria-labelledby="studio-map-title">
+<div class="wrap">
+<div class="map-heading">
+<div>
+<span class="eyebrow">Find us</span>
+<h2 id="studio-map-title">Studio location</h2>
+<p data-config="city">Bangalore, Karnataka</p>
+</div>
+<a class="btn secondary" id="open-map" href="https://www.google.com/maps/search/?api=1&amp;query=Bhopal%2C%20Madhya%20Pradesh" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+</div>
+<div class="map-frame">
+<iframe id="studio-map-frame" title="Google Maps — Bangalore, Karnataka" src="https://maps.google.com/maps?q=Bhopal%2C%20Madhya%20Pradesh&amp;t=&amp;z=12&amp;ie=UTF8&amp;iwloc=&amp;output=embed" width="790" height="330" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+<p class="map-note" id="map-note">Illustrative studio city, not a verified office address. Internet access is required to display the map.</p>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap">
+<div class="footgrid">
+<div>
+<a class="brand" href="index.html" aria-label="AG Studio home">
+<img src="assets/logo.svg" alt="" width="46" height="46">
+<span class="brand-name">AG Studio<small>INTERIORS & DESIGN</small>
+</span>
+</a>
+<p>Thoughtful interiors for modern living.</p>
+</div>
+<div>
+<h3>Studio</h3>
+<p data-config="city">Bangalore, Karnataka</p>
+<p data-config="hours">Mon–Sat · 10 AM–6 PM</p>
+<a class="footlink" href="contact.html#studio-map">View location ↗</a>
+</div>
+<div>
+<h3>Get in touch</h3>
+<button class="footlink" data-contact="phone">+91 9876543210</button>
+<button class="footlink" data-contact="email">demo@agstudio.com</button>
+<button class="footlink" data-contact="instagram">Instagram ↗</button>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 AG Studio. All rights reserved.</span>
+<span>Website created by <strong>AG Studio</strong>
+</span>
+</div>
+<p class="demo-note">Studio demonstration · portfolio images are visual references; enquiries are simulated until real contact details are configured.</p>
+</div>
+</footer>
+<button class="whatsapp" data-contact="whatsapp" aria-label="Discuss a project on WhatsApp">
+<svg viewBox="0 0 24 24" aria-hidden="true">
+<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.5 14.6l-.4-.2-2.3.6.6-2.2-.3-.4A8 8 0 0 1 12 4Zm-3 3c-.4 0-.9.1-1.2.6-.8 1-.4 2.4.5 3.9 1.3 2.1 3.1 3.4 5.1 4.1 1.1.4 2.5.4 3.1-.5.3-.4.4-.9.3-1.2-.1-.2-.4-.3-.7-.5l-1.8-.9c-.3-.1-.6-.2-.8.1l-.8.9c-.2.2-.4.2-.7.1-1.3-.6-2.2-1.4-2.9-2.6-.2-.3-.2-.5 0-.7l.6-.7c.2-.2.2-.4.1-.7L9.9 7.5C9.7 7.1 9.5 7 9 7Z"/>
+</svg>WhatsApp</button>
+<dialog class="dialog small-dialog" id="contact-dialog" aria-labelledby="contact-dialog-title">
+<button class="close" data-close aria-label="Close">×</button>
+<div class="dialog-body">
+<h2 id="contact-dialog-title">Get in touch</h2>
+<p id="contact-dialog-text">
+</p>
+<div class="message" id="contact-message" hidden>
+</div>
+<button class="btn" id="copy-message" hidden>Copy message</button>
+<p class="dialog-status" id="copy-status" role="status">
+</p>
+</div>
+</dialog>
+</body>
+</html>
